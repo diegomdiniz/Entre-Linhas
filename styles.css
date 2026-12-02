@@ -48,7 +48,7 @@ h1 em, h2 em { color: var(--rust); font-weight: inherit; }
 .topics { background: #201915; color: var(--paper); padding-block: clamp(3.25rem, 7vw, 6rem); }
 .topics .eyebrow, .topics h2 em { color: var(--orange); }
 h2 { margin-top: 1rem; font-size: clamp(3.1rem, 6.15vw, 6rem); line-height: .91; }
-.topic-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: start; gap: 1rem; margin-top: 2.3rem; }
+.topic-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: start; gap: 1rem; margin-top: 2.3rem; }
 details { border: 1px solid #695242; background: #281f19; }
 summary { position: relative; display: flex; min-height: 192px; flex-direction: column; padding: 1.4rem; cursor: pointer; list-style: none; }
 summary::-webkit-details-marker { display: none; }
@@ -58,6 +58,8 @@ summary:hover { background: #34261d; }
 .icon-sport::before { content: ""; position: absolute; inset: 4px; border-block: 1px solid; }
 .icon-sport::after { content: ""; position: absolute; left: 50%; top: 0; height: 100%; border-left: 1px solid; }
 .icon-psych { font: 2.3rem/.9 var(--serif); }
+.icon-nutrition::before { content: ""; position: absolute; inset: 10px 7px 2px 4px; border: 1px solid; border-radius: 48% 48% 44% 44%; }
+.icon-nutrition::after { content: ""; position: absolute; width: 11px; height: 6px; left: 16px; top: 3px; border: 1px solid; border-radius: 80% 0 80% 0; transform: rotate(-20deg); }
 .icon-life::before, .icon-life::after { content: ""; position: absolute; inset: 3px 10px 5px 0; border: 1px solid; border-radius: 52%; }
 .icon-life::after { transform: translateX(10px); }
 .topic-name { font: 500 1.85rem/1.05 var(--serif); letter-spacing: -.04em; padding-right: 2rem; }
@@ -78,6 +80,9 @@ details p { margin: 0 1.4rem 1.4rem; border-top: 1px solid #695242; padding-top:
 @media (max-width: 1100px) and (min-width: 761px) {
   h1 { font-size: clamp(3.4rem, 7.05vw, 6rem); }
   .wrap { width: calc(100% - 72px); }
+}
+@media (max-width: 1020px) and (min-width: 761px) {
+  .topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 760px) {
   .wrap { width: calc(100% - 40px); }
